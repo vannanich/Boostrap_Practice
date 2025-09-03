@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>demo practice</title>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<!-- lg start from 1024 -->
+ <!--md start from 760   -->
+ <style>
+    .blog{
+        border-radius: 40px 5px !important ;
+        overflow: hidden;
+
+    }
+    .img{
+        width: 40px;
+        height: 40px;
+        margin-right: 20px;
+        border-radius: 100%;
+        object-fit: cover;
+    }
+ </style>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <!-- container-fluid it meant full screen -->
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <div class="d-flex ms-auto gap-3" >
+                    <button class="btn btn-primary rounded-pill" type="submit"><i class="bi bi-cloud-arrow-down-fill"></i> Download</button>
+                    <button class="btn btn-light" type="submit"><i class="bi bi-cloud-arrow-down-fill"></i> Doc</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bodyyy -->
+     <section class="py-5 bg-primary bg-opacity-10">
+        <div class="container">
+            <h3>Card</h3>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequuntur inventore possimus qui repellat, accusantium id enim perferendis nostrum deleniti mollitia eos a aliquid earum fuga corrupti tempore necessitatibus odio laboriosam.</p>
+            <div class="row">
+                <div class="col-4">
+                    <div class="  card blog rounded-4" >
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTSwUeBM_ry3qWx4QCDkEmcCIcI0DI7Jqn8g&s" alt="">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-4">
+                    <div class="card rounded-4" > 
+                        <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dHVsaXB8ZW58MHx8MHx8fDA%3D" class="card-img-top rounded-top-4" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                    
+                </div>
+                 <div class="col-4">
+                    <div class="card rounded-4" >
+                        <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dHVsaXB8ZW58MHx8MHx8fDA%3D" class="card-img-top rounded-top-4" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                                        
+                </div>
+            </div>
+        </div>
+     </section>
+
+     <!-- table -->
+     <section class="py-5 bg-success bg-opacity-10">
+        <div class="container">
+            <div class="card p-4">
+                <h2>Meeting</h2>
+                <table class="table">
+                    <thead>
+                        <tr>
+                       
+                            <th scope="col">Name</th>
+                            <th scope="col">Date</th>
+                            <th scope="col">Time</th>
+                            <th scope="col">Status</th>
+                            <th scope="col">More</th>
+                        </tr>
+                    </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">
+                                    <img class="img" src="https://i.pinimg.com/236x/71/fc/c8/71fcc80e1535433d1293ea2ce788ebe8.jpg" alt="">
+                                    Nich
+                                </th>
+                                <!-- <th scope="row">Nich</th> -->
+                                <td>02-02-2007</td>
+                                <td>12:00AM</td>
+                                <td><i class="bi bi-check2-circle"></i></td>
+                                <td>
+                                    <div class="dropdown">
+                                        <button class="btn btn-secondary c" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                           <i class="bi bi-three-dots-vertical"></i>
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Action</a></li>
+                                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                        </ul>
+                                    </div>
+                                </td>
+                            </tr>
+                             <tr>
+                                <!-- <th scope="row">Meyly</th> -->
+                                <th scope="row">
+                                    <img class="img" src="https://i.pinimg.com/236x/71/fc/c8/71fcc80e1535433d1293ea2ce788ebe8.jpg" alt="">
+                                    Meyly
+
+                                </th>
+                                <td>03-03-2007</td>
+                                <td>1:00AM</td>
+                                <td><i class="bi bi-check2-circle"></i></td>
+                                <td>
+                                    <div class="dropdown">
+                                        <button class="btn btn-secondary c" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                           <i class="bi bi-three-dots-vertical"></i>
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Action</a></li>
+                                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                        </ul>
+                                    </div>
+                                </td>
+                            </tr>
+                             <tr>
+                                <!-- <th scope="row">Pichta</th> -->
+                                <th scope="row">
+                                    <img class="img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyA1Tbehat5PNiQ3EkHhkEGvCxYHNFO3vl5ZCgkbdvy7zOgzMBhZ59ATmWwUoHZ_ItLXU&usqp=CAU" alt="">
+                                    Picta
+                                </th>
+                                <td>04-04-2007</td>
+                                <td>2:00AM</td>
+                                <td><i class="bi bi-check2-circle"></i></td>
+                                <td>
+                                    <div class="dropdown">
+                                        <button class="btn btn-secondary c" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                           <i class="bi bi-three-dots-vertical"></i>
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Action</a></li>
+                                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                        </ul>
+                                    </div>
+                                </td>
+                            </tr>
+                             <tr>
+                                <!-- <th scope="row">Mana</th> -->
+                                <th scope="row">
+                                    <img class="img" src="https://i.pinimg.com/236x/0e/68/42/0e68424c71a713423a2ae0705658b4b5.jpg" alt="">
+                                    Mana
+
+                                </th>
+                                <td>05-05-2007</td>
+                                <td>13:00AM</td>
+                                <td><i class="bi bi-check2-circle"></i></td>
+                                <td>
+                                    <div class="dropdown">
+                                        <button class="btn btn-secondary c" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                           <i class="bi bi-three-dots-vertical"></i>
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Action</a></li>
+                                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                        </ul>
+                                    </div>
+                                </td>
+                            </tr>
+                             <tr>
+                                <!-- <th scope="row">Chhai</th> -->
+                                <th scope="row">
+                                    <img class="img" src="https://i.pinimg.com/236x/68/a5/54/68a554e9c76b2f1685d1f77594c1d490.jpg" alt="">
+                                    Chhai
+
+                                </th>
+                                <td>06-06-2007</td>
+                                <td>4:00AM</td>
+                                <td><i class="bi bi-check2-circle"></i></td>
+                                <td>
+                                    <div class="dropdown">
+                                        <button class="btn btn-secondary c" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                           <i class="bi bi-three-dots-vertical"></i>
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Action</a></li>
+                                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                        </ul>
+                                    </div>
+                                </td>
+                            </tr>
+                            
+                        </tbody>
+                    </table>
+            </div>
+        </div>
+
+     </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script> 
+</body>
+</html>
